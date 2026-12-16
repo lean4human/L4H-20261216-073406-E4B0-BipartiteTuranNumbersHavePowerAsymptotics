@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-073406-E4B0-BipartiteTuranNumbersHavePowerAsymptotics",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "36c905fe2b6d645b8d8673a2ec68594ed377cd165104d48055f15da7941d7d04",
+      "source": {
+        "revision": "84d2772b1bd12549d50636fe350e9302460eaa87",
+        "path": "README.md",
+        "sha256": "a743ae9b9b98898d1d2120ec694b644554a4bb240406adaf0b62fde8f9791f78",
+        "authors": [
+          "Paul Erdős",
+          "Miklós Simonovits"
+        ],
+        "locator": "Paul Erdős, On the combinatorial problems which I would most like to see solved, Combinatorica 1 (1981), 25–42. Author-archive PDF p. 6, Section III, item 2, equation (1) following “some of our favourite joint problems”.",
+        "prior_credit": "Paul Erdős explicitly credits Miklós Simonovits as co-proposer in the 1967 and 1981 accounts. The 1967 paper gives the positive-limit assertion for chromatic number two as equation (8), a consequence of the broader joint conjecture in equation (7). The 1970 joint paper recalls an earlier formulation and rules out its restricted list of exponents. The 1981 paper states the power-asymptotic question directly in equation (1)."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be a finite simple bipartite graph with at least two edges. For a natural number $n$, let $\\operatorname{ex}(n;G)$ be the maximum number of edges of a simple graph on $n$ vertices containing no subgraph isomorphic to $G$. The forbidden copy is an ordinary subgraph. An injective vertex map that preserves every edge of $G$ suffices.\n\nFor every such $G$, are there real constants $\\beta=\\beta(G)\\in[1,2)$ and $c_G>0$ such that\n$$\n\\operatorname{ex}(n;G)\\sim c_G n^\\beta,\n\\qquad\\text{equivalently}\\qquad\n\\lim_{n\\to\\infty}\\frac{\\operatorname{ex}(n;G)}{n^\\beta}=c_G?\n$$",
+          "title": "Erdős–Simonovits conjecture on power asymptotics for the Turán numbers of bipartite graphs",
+          "value": "The conjecture asks whether every finite bipartite forbidden graph in the stated range has a single asymptotic exponent and a positive leading constant for its extremal edge count."
+        },
+        "zh": {
+          "statement": "设 $G$ 是至少有两条边的有限简单二部图。对自然数 $n$，记 $\\operatorname{ex}(n;G)$ 为所有不含与 $G$ 同构的子图的 $n$ 顶点简单图中，边数的最大值。这里的子图按通常意义理解。只需存在一个保留 $G$ 中每条边的顶点单射，就构成一个副本。\n\n对每个这样的 $G$，是否存在实常数 $\\beta=\\beta(G)\\in[1,2)$ 和 $c_G>0$，使得\n$$\n\\operatorname{ex}(n;G)\\sim c_G n^\\beta,\n\\qquad\\text{等价地}\\qquad\n\\lim_{n\\to\\infty}\\frac{\\operatorname{ex}(n;G)}{n^\\beta}=c_G\\ ?\n$$",
+          "title": "Erdős–Simonovits 二部图极值数的幂渐近猜想",
+          "value": "这个猜想问，禁止任意满足所列条件的有限二部图时，所能保留的最大边数是否具有确定的幂指数和正的首项常数。"
+        }
+      }
+    }
+  }
 }
