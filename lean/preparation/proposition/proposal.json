@@ -1,0 +1,118 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Let $G$ be a finite simple bipartite graph with at least two edges.",
+      "id": "en-forbidden-graph",
+      "lean_fragment": "∀ (q : ℕ) (G : SimpleGraph (Fin q)), G.IsBipartite → 2 ≤ G.edgeFinset.card →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "For a natural number $n$, let $\\operatorname{ex}(n;G)$ be the maximum number of edges of a simple graph on $n$ vertices containing no subgraph isomorphic to $G$. The forbidden copy is an ordinary subgraph. An injective vertex map that preserves every edge of $G$ suffices.",
+      "id": "en-extremal-number",
+      "lean_fragment": "(fun n : ℕ => (SimpleGraph.extremalNumber n G : ℝ))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "For every such $G$, are there real constants $\\beta=\\beta(G)\\in[1,2)$ and $c_G>0$ such that",
+      "id": "en-exponent-and-constant",
+      "lean_fragment": "∃ β c : ℝ, β ∈ Set.Ico 1 2 ∧ 0 < c ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$$\n\\operatorname{ex}(n;G)\\sim c_G n^\\beta,\n\\qquad\\text{equivalently}\\qquad\n\\lim_{n\\to\\infty}\\frac{\\operatorname{ex}(n;G)}{n^\\beta}=c_G?\n$$",
+      "id": "en-full-asymptotic",
+      "lean_fragment": "Asymptotics.IsEquivalent Filter.atTop\n        (fun n : ℕ => (SimpleGraph.extremalNumber n G : ℝ))\n        (fun n : ℕ => c * (n : ℝ) ^ β)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "设 $G$ 是至少有两条边的有限简单二部图。",
+      "id": "zh-forbidden-graph",
+      "lean_fragment": "∀ (q : ℕ) (G : SimpleGraph (Fin q)), G.IsBipartite → 2 ≤ G.edgeFinset.card →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "对自然数 $n$，记 $\\operatorname{ex}(n;G)$ 为所有不含与 $G$ 同构的子图的 $n$ 顶点简单图中，边数的最大值。这里的子图按通常意义理解。只需存在一个保留 $G$ 中每条边的顶点单射，就构成一个副本。",
+      "id": "zh-extremal-number",
+      "lean_fragment": "(fun n : ℕ => (SimpleGraph.extremalNumber n G : ℝ))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "对每个这样的 $G$，是否存在实常数 $\\beta=\\beta(G)\\in[1,2)$ 和 $c_G>0$，使得",
+      "id": "zh-exponent-and-constant",
+      "lean_fragment": "∃ β c : ℝ, β ∈ Set.Ico 1 2 ∧ 0 < c ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$$\n\\operatorname{ex}(n;G)\\sim c_G n^\\beta,\n\\qquad\\text{等价地}\\qquad\n\\lim_{n\\to\\infty}\\frac{\\operatorname{ex}(n;G)}{n^\\beta}=c_G\\ ?\n$$",
+      "id": "zh-full-asymptotic",
+      "lean_fragment": "Asymptotics.IsEquivalent Filter.atTop\n        (fun n : ℕ => (SimpleGraph.extremalNumber n G : ℝ))\n        (fun n : ℕ => c * (n : ℝ) ^ β)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-7267d568eb4f9f8ae854a2e3e414dbb6e41f0e30",
+  "reading": {
+    "en": {
+      "contribution": "The Lean target represents arbitrary finite forbidden graphs up to relabeling and expresses the full asymptotic equivalence between their extremal number and a positive multiple of a real power.",
+      "credit": "Paul Erdős and Miklós Simonovits jointly proposed the conjecture. Erdős records the joint attribution before equation (7) in 1967 and before equation (1) of Section III, item 2, in the 1981 author-archive version.",
+      "motivation": "For each fixed bipartite forbidden graph, a growth exponent and a positive leading constant would determine the leading term of the maximum edge count.",
+      "statement": "Let $G$ be a finite simple bipartite graph with at least two edges. For a natural number $n$, let $\\operatorname{ex}(n;G)$ be the maximum number of edges of a simple graph on $n$ vertices containing no subgraph isomorphic to $G$. The forbidden copy is an ordinary subgraph. An injective vertex map that preserves every edge of $G$ suffices.\n\nFor every such $G$, are there real constants $\\beta=\\beta(G)\\in[1,2)$ and $c_G>0$ such that\n$$\n\\operatorname{ex}(n;G)\\sim c_G n^\\beta,\n\\qquad\\text{equivalently}\\qquad\n\\lim_{n\\to\\infty}\\frac{\\operatorname{ex}(n;G)}{n^\\beta}=c_G?\n$$",
+      "title": "Erdős–Simonovits conjecture on power asymptotics for the Turán numbers of bipartite graphs"
+    },
+    "zh": {
+      "contribution": "Lean 目标用有限编号表示任意有限禁图，并把极值数与带正常数的实数幂之间的完整渐近等价写成一个闭合命题。",
+      "credit": "Paul Erdős 和 Miklós Simonovits 共同提出这一猜想。Erdős 在 1967 年文献式（7）前以及 1981 年作者存档版第 III 节第 2 项式（1）前写明了共同归属。",
+      "motivation": "固定一个二部禁图后，猜想问极值边数是否存在确切的幂指数和正的首项常数。知道这两项就能确定极值边数随顶点数增长的主项。",
+      "statement": "设 $G$ 是至少有两条边的有限简单二部图。对自然数 $n$，记 $\\operatorname{ex}(n;G)$ 为所有不含与 $G$ 同构的子图的 $n$ 顶点简单图中，边数的最大值。这里的子图按通常意义理解。只需存在一个保留 $G$ 中每条边的顶点单射，就构成一个副本。\n\n对每个这样的 $G$，是否存在实常数 $\\beta=\\beta(G)\\in[1,2)$ 和 $c_G>0$，使得\n$$\n\\operatorname{ex}(n;G)\\sim c_G n^\\beta,\n\\qquad\\text{等价地}\\qquad\n\\lim_{n\\to\\infty}\\frac{\\operatorname{ex}(n;G)}{n^\\beta}=c_G\\ ?\n$$",
+      "title": "Erdős–Simonovits 二部图极值数的幂渐近猜想"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-073406-E4B0-BipartiteTuranNumbersHavePowerAsymptotics",
+  "review_scope": {
+    "boundary_cases": "β=1 纳入而 β=2 排除，c_G=0 排除。无边禁图和仅一条边的禁图在充分大宿主上的极值数按稿件约定为零。允许非连通禁图和孤立点。",
+    "correspondence": {
+      "conclusion": "两种语言均问逐图存在 β∈[1,2) 和 c_G>0 使 ex(n;G)/n^β→c_G。Lean 的实数见证和 Filter.atTop 上的渐近等价保留同一首项极限。",
+      "correspondence": "对合格禁图和充分大的 n，最大 G-free 边数比最小强制边数少一。取 β=1+α 后归一化差项趋于零。c_G n^β 最终严格为正，故渐近等价等同于两列的商趋于一。",
+      "definitions": "冻结稿把宿主定义为 n 顶点简单图，并用保边顶点单射定义普通副本。固定 Mathlib 的 Copy 是单射图同态，extremalNumber 取 Fin n 上 G-free 的简单图的最大边数。",
+      "hypotheses": "两种语言均以有限简单二部图且至少有两条边为范围。Lean 依次使用 Fin q、SimpleGraph、IsBipartite 及 edgeFinset.card 上的闭下界 2。",
+      "reviewer": "site-review-ucEc9KBdflMKnwPs_uiRVYOgwex2yJ2z07qEEd0QKSs",
+      "scope": "本题对应 1981 年式（1）及 Erdős Problems 第 713 题首问的非退化范围。指数有理性、指数的实现、立方体和完全二部图下界属于后续各问。",
+      "source_statement": "Erdős 作者存档 PDF 第 6 页第 III 节第 2 项式（1）问二部图的强制边数 f(n;G) 除以 n^(1+α) 是否收敛到正的有限常数，其中 0≤α<1。"
+    },
+    "dependencies": "静态核对题仓固定的 Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679。有限图、普通副本、极值数和渐近等价使用其标准定义。Lean 目标准入由题仓 CI 验收。",
+    "domains": "任意有限顶点集都可双射到 Fin q，重新编号保留二部性、边数和禁图极值数。宿主阶数 n 遍历自然数，两个见证都是实数且可随禁图变化。",
+    "nonvacuity": "三顶点路径是允许的禁图，其自由宿主是匹配加孤立点，极值数为 ⌊n/2⌋。禁止两条独立边时星图给出 n−1 条边的自由宿主。",
+    "preparer": "site-publication-7267d568eb4f9f8ae854a2e3e414dbb6e41f0e30",
+    "reviewer": "site-review-ucEc9KBdflMKnwPs_uiRVYOgwex2yJ2z07qEEd0QKSs",
+    "source_sha256": "215309da399c75fae64ec3ff27ca5f726c4251295dd6f7e736c4b54cfe4d43bf",
+    "target_digest": "36c905fe2b6d645b8d8673a2ec68594ed377cd165104d48055f15da7941d7d04"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Paul Erdős",
+      "Miklós Simonovits"
+    ],
+    "locator": "Paul Erdős, On the combinatorial problems which I would most like to see solved, Combinatorica 1 (1981), 25–42. Author-archive PDF p. 6, Section III, item 2, equation (1) following “some of our favourite joint problems”.",
+    "path": "README.md",
+    "prior_credit": "Paul Erdős explicitly credits Miklós Simonovits as co-proposer in the 1967 and 1981 accounts. The 1967 paper gives the positive-limit assertion for chromatic number two as equation (8), a consequence of the broader joint conjecture in equation (7). The 1970 joint paper recalls an earlier formulation and rules out its restricted list of exponents. The 1981 paper states the power-asymptotic question directly in equation (1).",
+    "revision": "7267d568eb4f9f8ae854a2e3e414dbb6e41f0e30",
+    "sha256": "215309da399c75fae64ec3ff27ca5f726c4251295dd6f7e736c4b54cfe4d43bf"
+  },
+  "source_digest": "215309da399c75fae64ec3ff27ca5f726c4251295dd6f7e736c4b54cfe4d43bf",
+  "sources": {
+    "README.md": {
+      "sha256": "215309da399c75fae64ec3ff27ca5f726c4251295dd6f7e736c4b54cfe4d43bf"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen scoped Classical in\ndef wishpool_target_prop : Prop :=\n  ∀ (q : ℕ) (G : SimpleGraph (Fin q)), G.IsBipartite → 2 ≤ G.edgeFinset.card →\n    ∃ β c : ℝ, β ∈ Set.Ico 1 2 ∧ 0 < c ∧\n      Asymptotics.IsEquivalent Filter.atTop\n        (fun n : ℕ => (SimpleGraph.extremalNumber n G : ℝ))\n        (fun n : ℕ => c * (n : ℝ) ^ β)\n",
+    "state": "preparing",
+    "target_digest": "36c905fe2b6d645b8d8673a2ec68594ed377cd165104d48055f15da7941d7d04"
+  },
+  "target_id": "proposition"
+}

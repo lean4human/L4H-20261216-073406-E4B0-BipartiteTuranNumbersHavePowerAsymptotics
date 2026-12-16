@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "恰有两条边的图也在范围内，允许孤立点、非连通图以及两条边相邻或分离。",
+      "clause": "en-forbidden-graph",
+      "conclusion": "两个前提共同限定须有实指数和正常数的禁图，结论对应每个合格图。",
+      "definitions": "Mathlib 的 SimpleGraph 使用无环对称邻接关系，IsBipartite 表示可用两种颜色着色。",
+      "dependencies": "固定 Mathlib 的 Bipartite 定义及无序边集的有限基数给出两个谓词的含义。",
+      "hypotheses": "IsBipartite 和 2≤edgeFinset.card 是并列条件，给出二部性和至少两边。",
+      "nonvacuity": "三顶点路径和两条独立边可在相应 Fin q 上编号，并且都满足两个前提。",
+      "quantifiers": "先全称量化顶点数 q，再量化 Fin q 上每个简单图，覆盖所有有限禁图的重新编号。",
+      "scope_and_credit": "1981 年式（1）用二部性描述共同猜想。冻结稿明写至少两边以确定正极限问题的非退化范围。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "n 小于禁图顶点数时没有所需的单射，完全图是自由宿主。孤立禁图顶点仍须映入宿主。",
+      "clause": "en-extremal-number",
+      "conclusion": "序列取自然数极值边数，再强制转换成实数用于计算归一化极限。",
+      "definitions": "H.Free 排除从禁图到宿主的单射图同态，extremalNumber 在合格宿主中最大化无序边数。",
+      "dependencies": "固定 Mathlib 的 Copy 和 Extremal.Basic 定义给出单射、保边和有限上确界。",
+      "hypotheses": "题面要求简单宿主与普通副本，Mathlib 使用 Fin n 上的简单图和保边顶点单射。",
+      "nonvacuity": "禁图含边时无边宿主总为自由图，非空有限的候选集合保证存在边数最大值。",
+      "quantifiers": "宿主顶点的重新编号不改变最大值，参数 n 依次取遍全部自然数。",
+      "scope_and_credit": "Erdős 1981 年用最小强制边数表述。它和最大自由边数之差为一，归一化之差趋于零。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "线性增长可取 β=1。二次指数 β=2 和零首项系数均不符合见证条件。",
+      "clause": "en-exponent-and-constant",
+      "conclusion": "同一对 β 和 c 进入完整渐近等价，实数类型也表达常数有限。",
+      "definitions": "实数上的 Set.Ico 1 2 给出闭左开右区间，0<c 使见证为严格正常数。",
+      "dependencies": "实数上的 Set.Ico 给出指数范围，实数幂让同一指数在整个数列中固定。",
+      "hypotheses": "两个见证由给定的有限简单二部禁图及至少两边的前提触发。",
+      "nonvacuity": "三顶点路径的 β=1、c=1/2 是可达的线性情形，验证区间端点含义。",
+      "quantifiers": "存在量词置于每个合格禁图之后，实指数与首项常数可随禁图变化，且固定用于所有 n。",
+      "scope_and_credit": "1981 年式（1）写 0≤α<1，令 β=1+α 得到当前区间。1970 年排除的是早期受限指数列表。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "自然数序列允许 n=0。最终为正的分母和 atTop 极限处理了有限个初值。",
+      "clause": "en-full-asymptotic",
+      "conclusion": "ex(n;G)/(c*n^β)→1 与 ex(n;G)/n^β→c 互推，给出展示的完整首项等价。",
+      "definitions": "Asymptotics.IsEquivalent 定义为差相对于比较函数为小 o，后者最终非零时等价于商趋于一。",
+      "dependencies": "固定 Mathlib 的 AsymptoticEquivalent 给出最终非零时的 isEquivalent_iff_tendsto_one。",
+      "hypotheses": "当 n≥1 时实数 n 的实数幂为正，c>0 使整项 c*n^β 最终严格为正。",
+      "nonvacuity": "对三顶点路径，⌊n/2⌋ 除以 n 的极限为 1/2，展示整值边数的归一化极限。",
+      "quantifiers": "渐近等价沿自然数的 Filter.atTop 表达全序列的极限，见证只随禁图变化。",
+      "scope_and_credit": "1981 年式（1）与第 713 题首问都要求正的首项极限。指数有理性是后续独立提问。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "恰有两条边的图也在范围内，允许孤立点、非连通图以及两条边相邻或分离。",
+      "clause": "zh-forbidden-graph",
+      "conclusion": "两个前提共同限定须有实指数和正常数的禁图，结论对应每个合格图。",
+      "definitions": "Mathlib 的 SimpleGraph 使用无环对称邻接关系，IsBipartite 表示可用两种颜色着色。",
+      "dependencies": "固定 Mathlib 的 Bipartite 定义及无序边集的有限基数给出两个谓词的含义。",
+      "hypotheses": "IsBipartite 和 2≤edgeFinset.card 是并列条件，给出二部性和至少两边。",
+      "nonvacuity": "三顶点路径和两条独立边可在相应 Fin q 上编号，并且都满足两个前提。",
+      "quantifiers": "先全称量化顶点数 q，再量化 Fin q 上每个简单图，覆盖所有有限禁图的重新编号。",
+      "scope_and_credit": "1981 年式（1）用二部性描述共同猜想。冻结稿明写至少两边以确定正极限问题的非退化范围。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "n 小于禁图顶点数时没有所需的单射，完全图是自由宿主。孤立禁图顶点仍须映入宿主。",
+      "clause": "zh-extremal-number",
+      "conclusion": "序列取自然数极值边数，再强制转换成实数用于计算归一化极限。",
+      "definitions": "H.Free 排除从禁图到宿主的单射图同态，extremalNumber 在合格宿主中最大化无序边数。",
+      "dependencies": "固定 Mathlib 的 Copy 和 Extremal.Basic 定义给出单射、保边和有限上确界。",
+      "hypotheses": "题面要求简单宿主与普通副本，Mathlib 使用 Fin n 上的简单图和保边顶点单射。",
+      "nonvacuity": "禁图含边时无边宿主总为自由图，非空有限的候选集合保证存在边数最大值。",
+      "quantifiers": "宿主顶点的重新编号不改变最大值，参数 n 依次取遍全部自然数。",
+      "scope_and_credit": "Erdős 1981 年用最小强制边数表述。它和最大自由边数之差为一，归一化之差趋于零。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "线性增长可取 β=1。二次指数 β=2 和零首项系数均不符合见证条件。",
+      "clause": "zh-exponent-and-constant",
+      "conclusion": "同一对 β 和 c 进入完整渐近等价，实数类型也表达常数有限。",
+      "definitions": "实数上的 Set.Ico 1 2 给出闭左开右区间，0<c 使见证为严格正常数。",
+      "dependencies": "实数上的 Set.Ico 给出指数范围，实数幂让同一指数在整个数列中固定。",
+      "hypotheses": "两个见证由给定的有限简单二部禁图及至少两边的前提触发。",
+      "nonvacuity": "三顶点路径的 β=1、c=1/2 是可达的线性情形，验证区间端点含义。",
+      "quantifiers": "存在量词置于每个合格禁图之后，实指数与首项常数可随禁图变化，且固定用于所有 n。",
+      "scope_and_credit": "1981 年式（1）写 0≤α<1，令 β=1+α 得到当前区间。1970 年排除的是早期受限指数列表。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "自然数序列允许 n=0。最终为正的分母和 atTop 极限处理了有限个初值。",
+      "clause": "zh-full-asymptotic",
+      "conclusion": "ex(n;G)/(c*n^β)→1 与 ex(n;G)/n^β→c 互推，给出展示的完整首项等价。",
+      "definitions": "Asymptotics.IsEquivalent 定义为差相对于比较函数为小 o，后者最终非零时等价于商趋于一。",
+      "dependencies": "固定 Mathlib 的 AsymptoticEquivalent 给出最终非零时的 isEquivalent_iff_tendsto_one。",
+      "hypotheses": "当 n≥1 时实数 n 的实数幂为正，c>0 使整项 c*n^β 最终严格为正。",
+      "nonvacuity": "对三顶点路径，⌊n/2⌋ 除以 n 的极限为 1/2，展示整值边数的归一化极限。",
+      "quantifiers": "渐近等价沿自然数的 Filter.atTop 表达全序列的极限，见证只随禁图变化。",
+      "scope_and_credit": "1981 年式（1）与第 713 题首问都要求正的首项极限。指数有理性是后续独立提问。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "cb63c545ee5b673884df6f3541fde2ff7220ca13f7112642a75bbc0ae50d8830",
+  "repository": "lean4human/L4H-20261216-073406-E4B0-BipartiteTuranNumbersHavePowerAsymptotics",
+  "reviewer_operation": "site-review-ucEc9KBdflMKnwPs_uiRVYOgwex2yJ2z07qEEd0QKSs",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "核读 Erdős 作者存档 PDF 第 6 页第 III 节第 2 项式（1）及前后文。存档原句只写二部，冻结稿采用目标要求的至少两边的非退化范围。一边禁图的强制阈值最终为一，零边禁图在充分大的宿主中已经出现，两类归一化极限均为零。对已纳入的禁图，完全宿主最终含有副本，自由性在删边下保持，故 f(n;G)=ex(n;G)+1。取 β=1+α 后，归一化差趋零。固定 Mathlib 的普通副本和 Fin 编号保留该范围，最终非零的比较函数使 Lean 渐近等价与双语的正极限互推。1967 年印刷第 119 页式（7）前明确共同归功，式（8）给出色数二的正极限形式。1970 年合著文印刷第 378–379 页使用最大自由边数，式（8）的上下界排除式（7）的受限指数列表。1981 年式（1）紧接共同提问说明。Erdős Problems 第 713 题首问对应当前目标。管理原件与编号请求的四条引文、共同署名和 collection/erdos-problems 标签相符。",
+  "source_digest": "215309da399c75fae64ec3ff27ca5f726c4251295dd6f7e736c4b54cfe4d43bf",
+  "target_id": "proposition"
+}
